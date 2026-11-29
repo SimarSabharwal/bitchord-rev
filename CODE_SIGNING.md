@@ -6,10 +6,9 @@ The releases are **not code-signed**. On Windows, SmartScreen may warn about an
 unsigned download — choose **More info → Run anyway**. On macOS, right-click the app
 and pick **Open** the first time (see the README's installation steps).
 
-## Team
+## Maintainer
 
-- Committer and reviewer: [LoserDenji](https://github.com/LoserDenji)
-- Approvers: [LoserDenji](https://github.com/LoserDenji), [nxfu](https://github.com/nxfu)
+- Maintainer & Developer: [Simar Sabharwal (SS)](https://github.com/SimarSabharwal)
 
 ## Build-time credentials of the project's own
 

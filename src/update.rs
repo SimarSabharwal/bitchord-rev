@@ -29,10 +29,10 @@ use std::cmp::Ordering;
 use std::path::{Path, PathBuf};
 use std::sync::{Arc, Mutex};
 
-const LATEST: &str = "https://api.github.com/repos/LoserDenji/Bitchord-Desktop-Revived/releases/latest";
-const ALL_RELEASES: &str = "https://api.github.com/repos/LoserDenji/Bitchord-Desktop-Revived/releases";
-const BY_TAG: &str = "https://api.github.com/repos/LoserDenji/Bitchord-Desktop-Revived/releases/tags/v";
-pub const RELEASES: &str = "https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases";
+const LATEST: &str = "https://api.github.com/repos/SimarSabharwal/bitchord-rev/releases/latest";
+const ALL_RELEASES: &str = "https://api.github.com/repos/SimarSabharwal/bitchord-rev/releases";
+const BY_TAG: &str = "https://api.github.com/repos/SimarSabharwal/bitchord-rev/releases/tags/v";
+pub const RELEASES: &str = "https://github.com/SimarSabharwal/bitchord-rev/releases";
 
 /// Release notes by version: `None` while fetching or when there are none.
 type Notes = Arc<Mutex<std::collections::HashMap<String, Option<String>>>>;

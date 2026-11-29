@@ -3272,7 +3272,7 @@ fn settings_about(ui: &mut Ui) {
         divider(ui);
         about_row(ui, "It continues BitChord-PC-Continued", "By jackychan4891 — in the style of the BitChord Android app by kushagrasinghx, which made the icon and hosts the Listen Together relay.", "github.com/jackychan4891/BitChord-PC-Continued", "https://github.com/jackychan4891/BitChord-PC-Continued");
         divider(ui);
-        about_row(ui, "Credits", "Changes and additions by LoserDenji and nxfu, with lyrics providers following ForkChord and ideas from Sonora and Mochy-Music. The full list is in the README's Acknowledgements.", "github.com/LoserDenji/Bitchord-Desktop-Revived", "https://github.com/LoserDenji/Bitchord-Desktop-Revived");
+        about_row(ui, "Forked & Maintained by SS", "Forked from LoserDenji/Bitchord-Desktop-Revived and maintained by Simar Sabharwal (SS). Upstream core from ytm-rs by grapedjuice and BitChord-PC-Continued.", "github.com/SimarSabharwal/bitchord-rev", "https://github.com/SimarSabharwal/bitchord-rev");
         divider(ui);
         about_row(ui, "License", "BitChord Desktop Revived is free software under the GPL-3.0 license.", "gnu.org/licenses/gpl-3.0", "https://www.gnu.org/licenses/gpl-3.0");
         if filter_show(ui, "Noto Sans Devanagari font license") {
@@ -3712,13 +3712,13 @@ fn settings_zoom(ui: &mut Ui) {
     }
 }
 
-/// Settings › General's first card: the project's Discord server — the same place the
+/// Settings › General's first card: the project's GitHub page — the same place the
 /// update catalogue's news lands first.
 fn settings_community(ui: &mut Ui) {
     settings_section(ui, "Community", None, None, |ui| {
-        setting_row(ui, "Join the Discord server", Some("Release news as it happens, help with the app, and the talk the project runs on."), |ui| {
-            if pill(ui, "Join server", Some(icon::USERS), true).clicked() {
-                ui.ctx().open_url(egui::OpenUrl::new_tab(crate::discord::DISCORD_INVITE));
+        setting_row(ui, "Project GitHub", Some("Release downloads, issue tracking, source code, and updates on GitHub."), |ui| {
+            if pill(ui, "Visit GitHub", Some(icon::LINK), true).clicked() {
+                ui.ctx().open_url(egui::OpenUrl::new_tab(crate::discord::PROJECT_URL));
             }
         });
     });

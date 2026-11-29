@@ -35,9 +35,9 @@
 AppId={{44C00AFB-5305-4CCA-80C5-5F0D03AC0D29}
 AppName={#AppName}
 AppVersion={#AppVersion}
-AppPublisher=Loserdenji
-AppPublisherURL=https://github.com/LoserDenji/Bitchord-Desktop-Revived
-AppSupportURL=https://github.com/LoserDenji/Bitchord-Desktop-Revived/issues
+AppPublisher=Simar Sabharwal (SS)
+AppPublisherURL=https://github.com/SimarSabharwal/bitchord-rev
+AppSupportURL=https://github.com/SimarSabharwal/bitchord-rev/issues
 ; A pre-2.0.3 install under the shared AppId may live somewhere custom: keep it.
 DefaultDirName={code:DefaultDir}
 DefaultGroupName={#AppName}

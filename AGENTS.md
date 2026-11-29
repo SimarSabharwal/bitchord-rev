@@ -15,7 +15,7 @@ and a sister fork of [BitChord-PC-Continued](https://github.com/jackychan4891/Bi
 most code comes from upstream, and new upstream commits get ported in
 regularly. The fork's own features sit on top and must never be lost.
 
-**Commit as:** `LoserDenji <loserdenji@proton.me>`
+**Commit as:** `Simar Sabharwal <s.simarsinghsabharwal@gmail.com>`
 
 Work is handed over as patches: commit on top of the branch, then
 `git format-patch -1 <sha>` (applied on the receiving end with `git am`).

@@ -3,9 +3,9 @@ name = "bitchord"
 version = "2.0.2"
 edition = "2024"
 license = "GPL-3.0-only"
-authors = ["Loserdenji"]
-repository = "https://github.com/LoserDenji/Bitchord-Desktop-Revived"
-description = "Native BitChord client"
+authors = ["Simar Sabharwal (SS)"]
+repository = "https://github.com/SimarSabharwal/bitchord-rev"
+description = "Native BitChord Windows Client - Forked from LoserDenji/Bitchord-Desktop-Revived"
 
 [dependencies]
 anyhow = "1.0.104"

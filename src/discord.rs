@@ -35,13 +35,13 @@ pub const APP_NAME: &str = "BitChord PC";
 pub const STATUS_QUALITY: &str = "{status} · {quality}";
 
 /// The fork's own page, for the card's project button and Settings' example song.
-pub const PROJECT_URL: &str = "https://github.com/LoserDenji/Bitchord-Desktop-Revived";
+pub const PROJECT_URL: &str = "https://github.com/SimarSabharwal/bitchord-rev";
 /// What the project button says; Discord caps button labels at 32 characters.
 pub const PROJECT_BUTTON: &str = "Get BitChord PC";
 
-/// The project's Discord server: the Join server button in Settings and the update
+/// The project page / issues: the Join server button in Settings and the update
 /// catalogue both open this.
-pub const DISCORD_INVITE: &str = "https://discord.gg/bn2u89xUeH";
+pub const DISCORD_INVITE: &str = "https://github.com/SimarSabharwal/bitchord-rev";
 
 /// Discord fetches the public image. The app renders its own bundled copy.
 pub const ICON: &str = "https://wsrv.nl/?url=raw.githubusercontent.com/kushagrasinghx/BitChord/acf219a7e4a7f52f026d4336d5c7ac5cf7bfafcc/app/src/main/res/mipmap-xxxhdpi/ic_liquid_glass_foreground.png&cx=38&cy=38&cw=356&ch=356&output=png";

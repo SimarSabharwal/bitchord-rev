@@ -1169,7 +1169,7 @@ pub fn dialog(app: &mut App, ctx: &egui::Context) {
             ui.add_space(8.0);
             ui.label(egui::RichText::new(format!("BitChord {}", d.version)).font(theme::bold(26.0)).color(theme::text()));
             ui.add_space(3.0);
-            ui.label(egui::RichText::new("by Loserdenji").font(theme::semibold(13.0)).color(accent));
+            ui.label(egui::RichText::new("by Simar Sabharwal (SS)").font(theme::semibold(13.0)).color(accent));
             ui.add_space(3.0);
             let sub = if available.is_some() {
                 format!("You're on {}. {}", crate::update::current_version(), crate::update::package_step())
@@ -1219,9 +1219,9 @@ pub fn dialog(app: &mut App, ctx: &egui::Context) {
                 } else {
                     close = widgets::pill(ui, "Close", None, true).clicked();
                 }
-                // Where the news lands first, beside whatever else the bar offers.
-                if widgets::pill(ui, "Join the Discord server", Some(icon::USERS), false).clicked() {
-                    ui.ctx().open_url(egui::OpenUrl::new_tab(crate::discord::DISCORD_INVITE));
+                // Where the news and updates land first.
+                if widgets::pill(ui, "GitHub Repository", Some(icon::LINK), false).clicked() {
+                    ui.ctx().open_url(egui::OpenUrl::new_tab(crate::discord::PROJECT_URL));
                 }
             });
         });
